@@ -1,15 +1,13 @@
 package com.ecommerce.service;
 
-import java.util.List;
-
-import com.ecommerce.entity.Category;
-import com.ecommerce.exception.ResourceNotFoundException;
+import com.ecommerce.payload.CategoryDTO;
+import com.ecommerce.payload.CategoryResponse;
 
 public interface CategoryService {
 
-	public String saveCategory(Category category);
-	public List<Category> getAllCategory();
-	public String deleteCategoryById(Long categoryId);
-	public String updateCategory(Category category ,Long categoryId);
+	public CategoryDTO createCategory(CategoryDTO categoryDTO);
+	public CategoryResponse getAllCategory(Integer pageNumber,Integer pageSize,String sortBy,String sortOrder);
+	public CategoryDTO deleteCategory(Long categoryId);
+	public CategoryDTO updateCategory(CategoryDTO categoryDTO ,Long categoryId);
 	
 }

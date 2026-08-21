@@ -17,7 +17,7 @@ public class Category {
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
 	private Long categoryId;
 	
-	//@NotBlank
+	@NotBlank
 	@Size(min=5,message="contain only 5 char")
 	private String categoryName;
     
